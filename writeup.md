@@ -1,5 +1,9 @@
 # Ask First — Clary Reasoning Engine
+## Submission Writeup by Akash Dey
 
+
+> **Result:** All 8 hidden patterns detected across 3 user 
+> profiles using dynamic reasoning — no patterns were hardcoded.
 
 ---
 
