@@ -31,11 +31,14 @@ Cross-conversation health pattern detection with temporal reasoning.
 
 ## Architecture
 
+```
 pipeline/
-├── ingest.py           JSON → structured session records
-├── context_manager.py  Condensed timeline + targeted session builder  
-├── prompts.py          All LLM prompts (versioned here, not in graph.py)
-└── graph.py            LangGraph 3-node pipeline
+├── ingest.py            # JSON → structured session records
+├── context_manager.py  # Condensed timeline + targeted session builder
+├── prompts.py          # All LLM prompts (versioned here, not in graph.py)
+└── graph.py            # LangGraph 3-node pipeline
+app.py
+```
 
 ## LLM
 
