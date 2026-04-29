@@ -43,3 +43,5 @@ app.py
 ## LLM
 
 GPT-4o via OpenAI API. Temperature 0.2 for deterministic reasoning.
+Solo build by Akash Dey
+Email- deyakash81163@gmail.com
